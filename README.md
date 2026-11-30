@@ -11,11 +11,17 @@ Brightwork, a fictional scheduling and invoicing app for small trades businesses
 - **Only 28.5% of trials get there by day 3,** and people who sign up on a phone fall behind (23% against 33% on a computer)
 - **This shows a strong link, not proof of cause.** Keen users do more of everything, so the next step is a test
 
-![Sending a first invoice is the action most tied to paying](charts/01_action_effects.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/01_action_effects_dark.png">
+  <img alt="Sending a first invoice is the action most tied to paying" src="charts/01_action_effects.png">
+</picture>
 
 **How to read it:** each bar shows how much more likely a trial is to pay when it takes that action, after allowing for the other actions. Sending an invoice is far ahead.
 
-![Trials that invoice by day 3 convert at about 40%; those that never do, 9%](charts/02_invoice_timing.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/02_invoice_timing_dark.png">
+  <img alt="Trials that invoice by day 3 convert at about 40%; those that never do, 9%" src="charts/02_invoice_timing.png">
+</picture>
 
 ## What I'd do
 
@@ -54,7 +60,10 @@ Every new Brightwork account gets a 14-day free trial, and 19.6% convert to paid
 
 ## Charts
 
-![Mobile sign-ups are less likely to send an invoice by day 3](charts/03_mobile_gap.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/03_mobile_gap_dark.png">
+  <img alt="Mobile sign-ups are less likely to send an invoice by day 3" src="charts/03_mobile_gap.png">
+</picture>
 
 ## The test
 

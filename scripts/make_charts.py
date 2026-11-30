@@ -17,10 +17,12 @@ def main():
     fig, ax = bs.chart(height=4.8, label_in=2.1)
     bs.titles(fig, "Sending a first invoice is the action most tied to paying",
               "Change in conversion when a trial takes the action, other actions and sign-up profile held constant")
-    bs.hbar(ax, list(e.action), list(e.adjusted_effect_points), {0}, lambda v: f"+{v:.0f} pts", C, xmax=25,
+    bs.hbar(ax, list(e.action), list(e.adjusted_effect_points), {0}, lambda v: f"+{v:.0f} pts", C, xmax=25, room=0.35,
             sublabels=[f"done by {r:.0%} of teams of 2+" if a == "Invite a team member" else f"done by {r:.0%} of trials"
                        for a, r in zip(e.action, e.share_reaching)])
     bs.credit(fig, SRC)
+    _e = [round(v) for v in e.adjusted_effect_points]
+    bs.note_after(ax, f"+{_e[0]} pts", "twice the next action" if _e[0] == 2 * _e[1] else f"{_e[0] / _e[1]:.1f} times the next action")
     bs.save(fig, OUT / "01_action_effects.png")
 
     # 2. Timing of the first invoice
