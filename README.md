@@ -1,15 +1,15 @@
 # Trial Activation Milestone: Which Trial Action Predicts Paying, and How Fast Must It Happen?
 
-**In one line:** free-trial users who send their first invoice by day 3 are about four times as likely to pay, so onboarding should push everyone toward that step.
+**In one line:** people on a free trial who send their first invoice by day 3 are about four times as likely to pay. So that's the step onboarding should push everyone toward.
 
-Brightwork, a fictional scheduling and invoicing app for small trades businesses, gives every new account a 14-day free trial. About 1 in 5 trials become paying customers. Onboarding treats every setup step the same. Using 12,000 made-up trials, I asked: **which one action should onboarding focus on, and by when?**
+Brightwork is a made-up scheduling and invoicing app for small trades businesses. Every new account gets a 14-day free trial, and about 1 in 5 end up paying. Right now, onboarding treats every setup step the same. I used 12,000 made-up trials to find out: **which one action should onboarding focus on, and by when?**
 
 ## What I found
 
-- **Sending a first invoice matters most.** It's the action most tied to paying, ahead of connecting payments or adding clients
-- **Speed matters.** Trials that send an invoice by day 3 convert at about 40%, against 9% for trials that never send one
-- **Only 28.5% of trials get there by day 3,** and people who sign up on a phone fall behind (23% against 33% on a computer)
-- **This shows a strong link, not proof of cause.** Keen users do more of everything, so the next step is a test
+- **Sending a first invoice matters most.** It's tied to paying more than any other step, including connecting payments or adding clients
+- **How soon they do it matters too.** About 40% of trials that send an invoice by day 3 end up paying, compared to 9% of the ones that never send one
+- **Only 28.5% of trials get there by day 3.** People who sign up on a phone fall behind (23%, compared to 33% on a computer)
+- **This doesn't prove the invoice is the reason they pay.** Keen people do more of everything, so the next step is a test
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/01_action_effects_dark.png">
@@ -26,12 +26,12 @@ Brightwork, a fictional scheduling and invoicing app for small trades businesses
 ## What I'd do
 
 1. Make "send your first invoice by day 3" the goal of onboarding
-2. Focus the improvements on phone sign-ups, where the gap is biggest
+2. Work on phone sign-ups first, because that's where the gap is biggest
 3. Prove it with a fair test before rolling it out to everyone
 
 ## Why it matters
 
-Suppose onboarding gets 5 to 10 more trials in every 100 to send an invoice by day 3. That's about 156 to 624 more paying customers a year, worth $148K to $592K in annual revenue.
+Say onboarding gets 5 to 10 more trials in every 100 to send an invoice by day 3. That's about 156 to 624 more paying customers a year, worth $148K to $592K in annual revenue.
 
 ## Words used here
 
